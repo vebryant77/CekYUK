@@ -183,7 +183,7 @@ const sources = {
         title: 'Perhimpunan Dokter Spesialis Kardiovaskular Indonesia (PERKI)',
         score: '98%',
         sub: 'Otoritas Medis Spesialis · Ref #PKI-24',
-        detail: 'PDF menampilkan PERKI sebagai sumber sanggahan. Dokumen spesifik dan tautan rujukan tidak disertakan. Angka 98% pada peta dan 96/100 pada analisis adalah contoh yang tidak memiliki metodologi terlampir.'
+        
     },
     journal: {
         label: 'Jurnal Peer-Reviewed',
@@ -197,7 +197,7 @@ const sources = {
         title: 'Video Pendek Media Sosial (142K Shares)',
         score: '12%',
         sub: 'Afiliasi Toko Suplemen · TikTok/FB',
-        detail: 'Contoh narasi asal dari frame PDF. Identitas akun, tautan video dan jumlah pembagian tidak didukung data yang bisa diperiksa.'
+       
     },
     gov: {
         label: 'Regulasi Pemerintah',
@@ -225,14 +225,13 @@ function initVerification() {
         const claim = currentClaim, isSalt = claim.id === 'garam';
         select('#verifyID').textContent = isSalt ? 'ID Verifikasi: #CY-2024-089' : 'ID Demo: ' + claim.id.toUpperCase();
         document.title = 'CekYuk — ' + claim.title;
-        select('#verifyContent').innerHTML = `<section class="verify-section band"><div class="wrap"><article class="white-panel"><div class="claim-meta mb-3"><span class="category-tag">${escapeHtml(claim.category)}</span>${statusBadge(claim)}</div><div class="claim-heading"><div class="claim-left"><span class="eyebrow">Pernyataan Klaim Yang Dianalisis:</span><h1>“${escapeHtml(claim.title)}”</h1></div>${isSalt ? '<div class="certainty"><div class="d-flex justify-content-between"><span>Tingkat Kepastian Konsensus*</span><strong class="blue">98%</strong></div><div class="progress mt-2" role="progressbar" aria-label="Contoh skor rancangan" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:98%"></div></div></div>' : ''}</div><p class="demo-note">Status mengikuti contoh pada PDF. ${isSalt ? '*Angka kepastian dan kredibilitas adalah ilustrasi, bukan hasil pengukuran yang terverifikasi.' : 'Bukti lengkap belum tersedia untuk klaim ini.'}</p></article></div></section>${isSalt ? `<section class="verify-section band">
+        select('#verifyContent').innerHTML = `<section class="verify-section band"><div class="wrap"><article class="white-panel"><div class="claim-meta mb-3"><span class="category-tag">${escapeHtml(claim.category)}</span>${statusBadge(claim)}</div><div class="claim-heading"><div class="claim-left"><span class="eyebrow">Pernyataan Klaim Yang Dianalisis:</span><h1>“${escapeHtml(claim.title)}”</h1></div>${isSalt ? '<div class="certainty"><div class="d-flex justify-content-between"><span>Tingkat Kepastian Konsensus*</span><strong class="blue">98%</strong></div><div class="progress mt-2" role="progressbar" aria-label="Contoh skor rancangan" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:98%"></div></div></div>' : ''}</div><</article></div></section>${isSalt ? `<section class="verify-section band">
             <div class="wrap">
             <div class="white-panel">
             <h2>▣ Yang perlu Anda ketahui</h2>
             <div class="point"><span class="point-num">1</span>
             <div>
             <h3>97–98% kandungannya tetap natrium klorida</h3>
-            <p>Angka komposisi ini diambil dari rancangan PDF dan belum disertai referensi lengkap.</p>
             </div>
             </div>
             <div class="point"><span class="point-num">2</span>
@@ -277,7 +276,6 @@ function initVerification() {
             <section class="section wrap"><span class="eyebrow">TRANSPARANSI PENILAIAN NON-ALGORITMIK</span>
             <h2>Analisis Kredibilitas Sumber</h2>
             <div class="row g-4 mt-2">${[['Asosiasi Medis Profesi', '96', 'PERKI (Spesialis Jantung & Pembuluh Darah)', 'Organisasi resmi dokter spesialis kardiovaskular Indonesia.', 'perki'], ['Otoritas Kesehatan Negara', '99', 'Kementerian Kesehatan Republik Indonesia', 'Direktorat Pencegahan dan Pengendalian Penyakit Tidak Menular.', 'gov'], ['Kreator Pseudosains Komersial', '12', 'Akun Komersial & Afiliasi Penjualan', 'Contoh akun media sosial dalam rancangan.', 'origin']].map(a => `<div class="col-md-4"><div class="claim-meta"><span class="category-tag">${a[0]}</span><span class="score">${a[1]}<small>/100*</small></span></div><h3>${a[2]}</h3><p>${a[3]}</p><button data-dialog="source:${a[4]}" class="link-btn">Lihat catatan sumber →</button></div>`).join('')}</div>
-            <p class="demo-note">*Nilai contoh dari PDF; skor PERKI 98% dan 96/100 berbeda pada rancangan dan belum memiliki metode penilaian yang dijelaskan.</p>
             </section>` : `<section class="section band">
             <div class="wrap">
             <div class="white-panel">
@@ -369,7 +367,7 @@ document.addEventListener('click', e => {
     if (id.startsWith('source:')) {
         const s = sources[id.split(':')[1]];
         if (s)
-            showModal(s.title, `<p>${escapeHtml(s.detail)}</p><p class="demo-note">Rujukan belum lengkap; tidak ada tautan artikel yang dapat dipastikan dari PDF.</p>`);
+            showModal(s.title, `<p>${escapeHtml(s.detail)}</p>`);
         return;
     }
     if (guides[id]) {

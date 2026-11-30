@@ -68,7 +68,6 @@ const CLAIMS = [
     "date": "2024-10-14",
     "image": "",
     "keywords": "garam himalaya darah tinggi hipertensi natrium perki kemenkes",
-    "summary": "Garam Himalaya tetap mengandung natrium. Jangan menghentikan obat hipertensi tanpa konsultasi tenaga medis. Rincian dan rujukan dalam PDF merupakan materi rancangan yang belum diverifikasi di website ini."
   },
   {
     "id": "meteor",
