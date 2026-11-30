@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1" name="viewport"/>
+        <title>CekYuk — Jelajahi Klaim</title>
+        <link href="assets/vendor/bootstrap.min.css" rel="stylesheet"/>
+        <link href="assets/css/style.css" rel="stylesheet"/>
+        <script defer="" src="assets/vendor/bootstrap.bundle.min.js"></script>
+        <script defer="" src="assets/js/data.js"></script>
+        <script defer="" src="assets/js/script.js"></script>
+    </head>
+    <body data-page="jelajahi-klaim">
+        <header class="site-header">
+            <nav class="navbar navbar-expand-lg wrap">
+                <a class="brand navbar-brand" href="index.html">CekYuk</a><button aria-label="Buka menu" class="navbar-toggler" data-bs-target="#mainnav" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="mainnav">
+                    <div class="navbar-nav mx-auto gap-lg-2">
+                        <a class="nav-link" href="index.html">Beranda</a><a aria-current="page" class="nav-link active" href="jelajahi-klaim.html">Jelajahi Klaim</a><a class="nav-link" href="edukasi.html">Edukasi</a><a class="nav-link" href="tentang.html">Tentang Kami</a>
+                    </div>
+                    <div class="d-flex gap-2 flex-wrap nav-actions">
+                        <a class="btn btn-soft btn-sm" href="cek-fakta.html">⌕ Cari Klaim</a><a class="btn btn-primary btn-sm" href="cek-fakta.html">Mulai Cek Fakta</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="band catalog section">
+                <div class="wrap">
+                    <div class="breadcrumb-text"><a href="index.html">⌂ Beranda</a> / Jelajahi Klaim</div>
+                    <h1>Jelajahi klaim terverifikasi</h1>
+                    <p>Temukan fakta dari beragam topik, lengkap dengan bukti dan sumbernya.</p>
+                    <div class="filter-box mt-5">
+                        <label class="visually-hidden" for="catalogQuery">Cari klaim</label><input class="form-control" id="catalogQuery" placeholder="Cari berdasarkan judul klaim, nama tokoh, kata kunci, atau lembaga…" type="search"/><label class="visually-hidden" for="sortCatalog">Urutkan</label><select class="form-select" id="sortCatalog"><option value="new">Urutkan: Paling Baru Ditelaah</option><option value="old">Paling Lama Ditelaah</option><option value="az">Judul A–Z</option></select><button aria-label="Reset pencarian" class="btn btn-soft" id="resetCatalog" title="Reset pencarian">↻</button>
+                    </div>
+                    <div class="filters" id="catalogFilters"></div>
+                    <p aria-live="polite" class="small" id="catalogCount"></p>
+                    <div class="row g-4" id="catalogGrid"></div>
+                    <div class="pagination-box">
+                        <div id="pageInfo"></div>
+                        <nav aria-label="Halaman katalog" id="pagination"></nav>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="wrap">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <div>
+                        <a class="brand" href="index.html">CekYuk</a>
+                        <p class="small mb-0">Cek fakta dengan bukti terbuka.</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="tentang.html#metodologi">Panduan Verifikasi</a><button class="link-btn" data-dialog="faq">FAQ</button><button class="link-btn" data-dialog="contact">Kontak Tim &amp; Koreksi</button>
+                    </div>
+                </div>
+                <hr/>
+                <small>© 2025 CekYuk Indonesia. Lisensi Terbuka untuk Edukasi Publik.</small><small class="d-block mt-1">Prototipe edukasi — status klaim dan contoh rujukan mengikuti rancangan, bukan verifikasi independen.</small>
+            </div>
+        </footer>
+        <div aria-hidden="true" aria-labelledby="modalTitle" class="modal fade" id="infoModal" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="modalTitle"></h2>
+                        <button aria-label="Tutup" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body" id="modalBody"></div>
+                    <div class="modal-footer">
+                        <button class="btn btn-soft" data-bs-dismiss="modal">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div aria-live="polite" class="notice" hidden="" id="notice" role="status"></div>
+    </body>
+</html>
