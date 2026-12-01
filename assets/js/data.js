@@ -66,7 +66,7 @@ const CLAIMS = [
     "category": "Kesehatan & Pangan",
     "group": "Kesehatan",
     "date": "2024-10-14",
-    "image": "",
+    "image": "garamhimalaya.jpg",
     "keywords": "garam himalaya darah tinggi hipertensi natrium perki kemenkes",
   },
   {
