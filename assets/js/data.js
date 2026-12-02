@@ -5,7 +5,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Kesehatan & Farmasi",
     "group": "Kesehatan",
-    "date": "2024-10-12",
+    "date": "2026-10-12",
     "image": "sirsak.jpeg",
     "keywords": "kanker sirsak obat kesehatan"
   },
@@ -15,7 +15,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Sosial & Kebijakan",
     "group": "Sosial & Kebijakan",
-    "date": "2024-10-09",
+    "date": "2026-10-09",
     "image": "ktp.jpeg",
     "keywords": "ktp ikd dukcapil biaya 150000"
   },
@@ -25,7 +25,7 @@ const CLAIMS = [
     "status": "VALID",
     "category": "Sains & Gizi",
     "group": "Kesehatan",
-    "date": "2024-10-05",
+    "date": "2026-10-05",
     "image": "gula.jpeg",
     "keywords": "gula tambahan insulin diabetes sains gizi"
   },
@@ -35,7 +35,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Teknologi & AI",
     "group": "Teknologi & AI",
-    "date": "2024-10-02",
+    "date": "2026-10-02",
     "image": "hibah.jpeg",
     "keywords": "video ai deepfake pejabat dana hibah"
   },
@@ -45,7 +45,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Lingkungan & Sains",
     "group": "Lingkungan & Sains",
-    "date": "2024-09-28",
+    "date": "2026-09-28",
     "image": "panas.jpeg",
     "keywords": "cuaca suhu bmkg gelombang panas"
   },
@@ -55,7 +55,7 @@ const CLAIMS = [
     "status": "BELUM DAPAT DIPASTIKAN",
     "category": "Sains & Energi",
     "group": "Lingkungan & Sains",
-    "date": "2024-09-20",
+    "date": "2026-09-20",
     "image": "nikel.jpeg",
     "keywords": "nikel baterai energi kendaraan listrik"
   },
@@ -65,7 +65,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Kesehatan & Pangan",
     "group": "Kesehatan",
-    "date": "2024-10-14",
+    "date": "2026-10-14",
     "image": "garamhimalaya.jpg",
     "keywords": "garam himalaya darah tinggi hipertensi natrium perki kemenkes",
   },
@@ -75,7 +75,7 @@ const CLAIMS = [
     "status": "TIDAK VALID",
     "category": "Teknologi / Media",
     "group": "Teknologi & AI",
-    "date": "2024-11-1    ",
+    "date": "2026-11-1    ",
     "image": "meteor.jpg",
     "keywords": "meteor video viral jawa timur pesisir"
   }
@@ -234,7 +234,7 @@ const claimDetails = {
     panas: {
         status: 'TIDAK VALID',
         topic: 'Gelombang Panas Ekstrem di Indonesia',
-        summary: 'Narasi yang beredar pada 2024 mengenai gelombang panas hingga 50°C di Indonesia telah dibantah melalui penjelasan BMKG.',
+        summary: 'Narasi yang beredar pada 2026 mengenai gelombang panas hingga 50°C di Indonesia telah dibantah melalui penjelasan BMKG.',
         points: [
             {
                 title: 'Suhu panas tidak selalu berarti heatwave',
@@ -242,7 +242,7 @@ const claimDetails = {
             },
             {
                 title: 'Narasi suhu 50°C telah diklarifikasi',
-                text: 'Pesan berantai mengenai gelombang panas antara 40 hingga 50 derajat Celsius pada 2024 tidak sesuai dengan penjelasan meteorologis BMKG saat itu.'
+                text: 'Pesan berantai mengenai gelombang panas antara 40 hingga 50 derajat Celsius pada 2026 tidak sesuai dengan penjelasan meteorologis BMKG saat itu.'
             },
             {
                 title: 'Pantau informasi cuaca resmi',
@@ -253,7 +253,7 @@ const claimDetails = {
             {
                 name: 'BMKG',
                 type: 'Otoritas Meteorologi',
-                description: 'Penjelasan resmi mengenai penyebab suhu udara panas di Indonesia pada Mei 2024.',
+                description: 'Penjelasan resmi mengenai penyebab suhu udara panas di Indonesia pada Mei 2026.',
                 url: 'https://www.bmkg.go.id/siaran-pers/bmkg-peralihan-musim-jadi-penyebab-suhu-udara-gerah'
             },
             {
